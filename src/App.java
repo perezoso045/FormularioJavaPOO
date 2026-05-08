@@ -1,0 +1,7 @@
+import vista.Formulario;
+public class App {
+    public static void main(String[] args) throws Exception {
+        Formulario formulario = new Formulario();
+        formulario.setVisible(true);    
+    }
+}

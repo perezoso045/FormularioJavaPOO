@@ -1,0 +1,14 @@
+# Java
+*.class
+
+# VSCode
+.vscode/
+
+# Compilados
+bin/
+
+# Logs
+*.log
+
+# Archivos temporales
+*.tmp
